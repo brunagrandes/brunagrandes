@@ -28,10 +28,10 @@ Aqui compartilho estudos de caso, laboratórios e projetos práticos de GRC, um 
 
 ## Projetos em Destaque
 
-- 🛡️ **[Programa de GRC para um Escritório de Arquitetura](https://github.com/SEU-USUARIO/programa-grc-escritorio-arquitetura)**: inventário de dados, registro e mapa de riscos, controles ISO 27001, checklist da LGPD e plano de 90 dias
-- 🔐 **[RIPD: Reconhecimento Facial em um Condomínio](https://github.com/SEU-USUARIO/ripd-reconhecimento-facial-condominio)**: relatório de impacto à proteção de dados para biometria facial, com bases legais, teste de necessidade, riscos aos titulares e privacidade desde a planta
-- 🔍 **[Análise de Incidente: GeForce NOW / GFN.am (2026)](https://github.com/SEU-USUARIO/analise-incidente-gfn-am)**: Cyber Kill Chain, resposta ao incidente e falhas de governança de terceiros
-- 🧪 **[Laboratório: Tratamento de Incidentes de Segurança](https://github.com/SEU-USUARIO/lab-tratamento-incidentes)**: dois cenários analisados pela NIST SP 800-61, com Modelo Diamante e Cyber Kill Chain
+- 🛡️ **[Programa de GRC para um Escritório de Arquitetura](https://github.com/brunagrandes/programa-grc-escritorio-arquitetura)**: inventário de dados, registro e mapa de riscos, controles ISO 27001, checklist da LGPD e plano de 90 dias
+- 🔐 **[RIPD: Reconhecimento Facial em um Condomínio](https://github.com/brunagrandes/ripd-reconhecimento-facial-condominio)**: relatório de impacto à proteção de dados para biometria facial, com bases legais, teste de necessidade, riscos aos titulares e privacidade desde a planta
+- 🔍 **[Análise de Incidente: GeForce NOW / GFN.am (2026)](https://github.com/brunagrandes/analise-incidente-gfn-am)**: Cyber Kill Chain, resposta ao incidente e falhas de governança de terceiros
+- 🧪 **[Laboratório: Tratamento de Incidentes de Segurança](https://github.com/brunagrandes/lab-tratamento-incidentes)**: dois cenários analisados pela NIST SP 800-61, com Modelo Diamante e Cyber Kill Chain
 
 ## Normas e Frameworks com que Trabalho
 
@@ -62,4 +62,4 @@ ISO/IEC 27001 · ISO/IEC 27005 · NIST CSF 2.0 · NIST SP 800-61 · LGPD e resol
 ## Contato
 
 📧 brunagrandesr@gmail.com
-💼 [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO)
+💼 [LinkedIn](https://www.linkedin.com/in/bruna-grandes)
